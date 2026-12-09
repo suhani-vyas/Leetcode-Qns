@@ -13,7 +13,7 @@ class Solution {
     int unit=0;
 
     for(int i=0;i<n;i++){ 
-        if(boxTypes[i][0] <= size){
+        if(boxTypes[i][0] <= size){ // we work on just i part
             size= size-boxTypes[i][0]; //reduce size if its greater than acceptable size
             unit = unit+boxTypes[i][0]*boxTypes[i][1];
         } else{
