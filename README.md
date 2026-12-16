@@ -46,6 +46,7 @@ Leetcode questions
 | [0268-missing-number](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0300-longest-increasing-subsequence) |
+| [0410-split-array-largest-sum](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0643-maximum-average-subarray-i) |
@@ -78,6 +79,7 @@ Leetcode questions
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0410-split-array-largest-sum) |
 | [0724-find-pivot-index](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/1004-max-consecutive-ones-iii) |
@@ -145,6 +147,7 @@ Leetcode questions
 | [0268-missing-number](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0300-longest-increasing-subsequence) |
+| [0410-split-array-largest-sum](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -181,6 +184,7 @@ Leetcode questions
 | [0070-climbing-stairs](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0300-longest-increasing-subsequence](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0300-longest-increasing-subsequence) |
+| [0410-split-array-largest-sum](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0509-fibonacci-number) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [1137-n-th-tribonacci-number](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/1137-n-th-tribonacci-number) |
@@ -227,6 +231,7 @@ Leetcode questions
 ## Greedy
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0410-split-array-largest-sum) |
 | [1710-maximum-units-on-a-truck](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/1710-maximum-units-on-a-truck) |
 ## Longest Common Subsequence
 |  |
