@@ -104,6 +104,7 @@ Leetcode questions
 | [0424-longest-repeating-character-replacement](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0424-longest-repeating-character-replacement) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0709-to-lower-case](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0709-to-lower-case) |
+| [1021-remove-outermost-parentheses](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/1143-longest-common-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -260,4 +261,12 @@ Leetcode questions
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0509-fibonacci-number) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
