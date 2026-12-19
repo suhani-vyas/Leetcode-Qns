@@ -8,6 +8,7 @@ Leetcode questions
 | ------- |
 | [0007-reverse-integer](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0268-missing-number) |
@@ -98,6 +99,7 @@ Leetcode questions
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0412-fizz-buzz) |
@@ -120,6 +122,7 @@ Leetcode questions
 | ------- |
 | [0001-two-sum](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/suhani-vyas/Leetcode-Qns/tree/master/0229-majority-element-ii) |
