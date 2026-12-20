@@ -20,19 +20,17 @@ class Solution {
 
                     // Consider only characters present in substring
                     if (freq[k] > 0) {
-
-                        if (freq[k] > max) {
-                            max = freq[k];
+  if (freq[k] > max) {
+     max = freq[k];
                         }
-                        if (freq[k] < min) {
-                            min = freq[k];
-                        }
-                    }
+     if (freq[k] < min) {
+     min = freq[k];
                 }
-                ans = ans + (max - min);
             }
+         }
+        ans = ans + (max - min);
         }
-        return ans;
-    }
-
+     }
+     return ans;
+ }
 }
